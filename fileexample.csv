@@ -1,0 +1,21 @@
+employee_id,employee_name,project_name,years_of_service,role
+E001,John Smith,Website Redesign,5,Project Manager
+E002,Emily Davis,CRM Implementation,3,Business Analyst
+E003,Michael Brown,Inventory Audit,7,Operations Lead
+E004,Sarah Johnson,Employee Onboarding,2,HR Coordinator
+E005,David Lee,Mobile App Launch,4,Software Engineer
+E006,Lisa White,Marketing Campaign,6,Marketing Specialist
+E007,James Wilson,Data Migration,3,Data Engineer
+E008,Karen Taylor,Client Onboarding,5,Client Success Manager
+E009,Robert King,Website Redesign,1,Junior Developer
+E010,Nina Patel,CRM Implementation,2,QA Analyst
+E011,Alice Green,E-commerce Platform,4,Product Manager
+E012,Tom White,Customer Feedback Tool,2,Business Analyst
+E013,Sophie Brown,Supply Chain Optimization,6,Operations Lead
+E014,Chris Black,Training Program Development,5,HR Specialist
+E015,Eric Johnson,System Integration,3,Software Developer
+E016,Olivia Wilson,Social Media Strategy,7,Marketing Coordinator
+E017,Henry Davis,Data Analysis Project,2,Data Analyst
+E018,Rachel Moore,Web Portal Development,5,Client Success Specialist
+E019,George King,Website Maintenance,1,Junior Developer
+E020,Diana Carter,Data Migration Support,3,QA Tester
